@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+
+<body
+    style="background-color: rgb(232, 232, 232); font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+    <div class="allMenu"
+        style="width: 93%; height: 80px; border-radius: 20px; background-color: white; margin: 40px 55px;">
+        <div style="display: flex; justify-content: space-between; padding-top: 10px;">
+            <img class="imgMn" src="../../images/heroicons_bars-3-20-solid.png" alt="">
+            <div style=" display: flex; gap: 20px; ;">
+                <h3 class="menu" style="margin-left: 50px; margin-top: 15px;">New Drops 🔥</h3>
+                <select class="menu" style="border: none; outline: none;">
+                    <option value="men">Men</option>
+                    <option value="Women">Women</option>
+                </select>
+                <select class="menu" style="border: none; outline: none;">
+                    <option style="font-style: italic; outline: none;" value="Women">Women</option>
+                    <option value="men">Men</option>
+                </select>
+            </div>
+            <img style="width: 130px; height: 32px; margin-top: 17px;" src="../../images/Group.png" alt="">
+            <div class="images" style="display:  flex; gap: 30px; margin: 15px 50px;">
+                <img class="menu" style="width: 28px; height: 28px;" src="../../images/Search.png" alt="">
+                <img style="width: 28px; height: 28px;" src="../../images/User (1).png" alt="">
+                <img style="width: 28px; height: 28px;" src="../../images/Frame 2.png" alt="">
+            </div>
+        </div>
+    </div>
+    <div class="BiggImage">
+        <div class="BiggImageDiv" >
+            <p style="font-size: 30px;">Limited time only</p>
+            <h1 class="BiggImageTex" >Get 30% off</h1>
+            <p style="color: #E7E7E3; ">Sneakers made with your comfort in mind so you <br> can put all of your focus
+                into your next session.</p>
+        </div>
+    </div>
+    <div style="display: flex; justify-content: space-between; margin-top: 50px;">
+        <div style="margin-left: 65px;">
+            <h1 class="Life">Life Style Shoes</h1>
+            <p style="color: #232321;">122 items</p>
+        </div>
+        <select
+            style="width: 150px; height: 45px; border-radius: 10px; background-color: white; border: none; margin-right: 65px;">
+            <option value="Trending">TRENDING</option>
+        </select>
+    </div>
+    <div style=" display: flex; justify-content: center; gap: 20px; margin-top: 70px; margin-bottom: 50px;">
+        <div class="Allfilter">
+            <h1 style="font-size: 25px;">Filters</h1>
+            <h1 style="font-size: 18px; margin-top: 20px;">Refine by</h1>
+            <div style="display: flex; gap: 20px; margin-top: 10px;">
+                <button
+                    style="width: 100px; height: 43px; border-radius: 10px; background-color: #4A69E2; color: white; border: none;">Mens</button>
+                <button
+                    style="width: 110px; height: 43px; border-radius: 10px; background-color: #4A69E2; color: white; border: none;">Casual</button>
+            </div>
+            <h1 style="font-size: 18px; margin-top: 30px;">SIZE</h1>
+            <div style="width: 310px; display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px;">
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: white;">38</button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: white;">39</button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: white;">40</button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: white;">41</button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: white;">42</button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: white;">43</button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: white;">44</button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: white;">45</button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: white;">46</button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: white;">47</button>
+            </div>
+            <h1 style="font-size: 18px; margin-top: 35px;">COLOR</h1>
+            <div style="width: 310px; display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px;">
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: #4A69E2;"></button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: #FFA52F"></button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: #232321;"></button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: #234D41;"></button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: #353336;"></button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: #F08155;"></button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: #C9CCC6;"></button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: #677282;"></button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: #925513;"></button>
+                <button
+                    style="width: 45px; height: 45px; border: none; border-radius: 10px;background-color: #BB8056;"></button>
+            </div>
+            <h1 style="font-size: 18px; margin-top: 30px; margin-bottom: 30px; ">SIZE</h1>
+            <div>
+                <div style="display: flex; gap: 20px; ">
+                    <input style="width: 20px; height: 20px; margin-top: 3px;" type="checkbox">
+                    <h1 style="font-size: 16px; ">Casual shoes</h1>
+                </div>
+                <div style="display: flex; gap: 20px;  margin-top: 15px;">
+                    <input style="width: 20px; height: 20px; margin-top: 3px;" type="checkbox">
+                    <h1 style="font-size: 16px; "> Runners</h1>
+                </div>
+                <div style="display: flex; gap: 20px;  margin-top: 15px;">
+                    <input style="width: 20px; height: 20px; margin-top: 3px;" type="checkbox">
+                    <h1 style="font-size: 16px; ">Hiking</h1>
+                </div>
+                <div style="display: flex; gap: 20px;  margin-top: 15px;">
+                    <input style="width: 20px; height: 20px; margin-top: 3px;" type="checkbox">
+                    <h1 style="font-size: 16px; "> Sneaker</h1>
+                </div>
+                <div style="display: flex; gap: 20px;  margin-top: 15px;">
+                    <input style="width: 20px; height: 20px; margin-top: 3px;" type="checkbox">
+                    <h1 style="font-size: 16px; "> Basketball</h1>
+                </div>
+                <div style="display: flex; gap: 20px;  margin-top: 15px;">
+                    <input style="width: 20px; height: 20px; margin-top: 3px;" type="checkbox">
+                    <h1 style="font-size: 16px; "> Golf</h1>
+                </div>
+                <div style="display: flex; gap: 20px;  margin-top: 15px;">
+                    <input style="width: 20px; height: 20px; margin-top: 3px;" type="checkbox">
+                    <h1 style="font-size: 16px; ">Outdoor</h1>
+                </div>
+            </div>
+            <h1 style="font-size: 18px; margin-top: 30px; margin-bottom: 30px; ">Gender</h1>
+            <div style="display: flex; gap: 20px;  margin-top: 15px;">
+                <input style="width: 20px; height: 20px; margin-top: 3px;" type="checkbox">
+                <h1 style="font-size: 16px; ">Men</h1>
+            </div>
+            <div style="display: flex; gap: 20px;  margin-top: 15px;">
+                <input style="width: 20px; height: 20px; margin-top: 3px;" type="checkbox">
+                <h1 style="font-size: 16px; ">Women</h1>
+            </div>
+            <h1 style="font-size: 18px; margin-top: 30px; margin-bottom: 30px; ">PRICE</h1>
+            <input step="width:500px;" type="range">
+        </div>
+        <div>
+            <div class="box"> </div>
+            <div class="paganatoin"><img src="../../images/Button (1).png" alt=""></div>
+        </div>
+    </div>
+    <div class="johnOur">
+        <div class="johnOur2">
+            <div>
+                <h1 style="font-size: 40px; color: white;">Join our KicksPlus <br>
+                    Club & get 15% off</h1>
+                <p style="color: white;">Sign up for free! Join the community.</p>
+                <div style="display: flex; gap: 5PX; margin-top: 30px;">
+                    <input
+                        style="width: 270px; height: 40px; border: none; border-radius: 5px; border: 1px solid white; background-color: transparent; padding-left: 20px; "
+                        placeholder="Email address" type="text">
+                    <button
+                        style="width: 100px; height: 40px; border-radius: 5px; border: none; background-color: #232321; color: white;">SUBMIT</button>
+                </div>
+            </div>
+            <img style="width: 370px; height: 120px; " src="../../images/Group 1.png" alt="">
+        </div>
+
+    </div>
+
+    <div class="aboutUs">
+        <div class="aboutUsDiv">
+            <div>
+                <h1 style="font-size: 40px; color: #FFA52F;">About us</h1>
+                <p style="color: white;">We are the biggest hyperstore in the universe. <br>
+                    We got you all cover with our exclusive <br>
+                    collections and latest drops.</p>
+            </div>
+            <div>
+                <h1 style="font-size: 25px; color: #FFA52F;"> Categories</h1>
+                <p style="color: white;">Runners <br>
+                    Sneakers <br>
+                    Basketball <br>
+                    Outdoor <br>
+                    Golf <br>
+                    Hiking</p>
+            </div>
+            <div>
+                <h1 style="font-size: 25px; color: #FFA52F;">Company</h1>
+                <p style="color: white;">About <br>
+                    Contact <br>
+                    Blogs</p>
+            </div>
+            <div>
+                <h1 style="font-size: 25px; color: #FFA52F;">Follow us </h1>
+                <div style="display: flex; gap: 20px; margin-top: 30px;">
+                    <img style="width: 24px; height: 24px;" src="../../images/ic_baseline-facebook.png" alt="">
+                    <img style="width: 24px; height: 24px;" src="../../images/mdi_instagram.png" alt="">
+                    <img style="width: 24px; height: 24px;" src="../../images/mdi_twitter.png" alt="">
+                    <img style="width: 24px; height: 24px;" src="../../images/ic_baseline-tiktok.png" alt="">
+                </div>
+            </div>
+        </div>
+        <img class="imgFooter2" src="../../images/Group (3).png" alt="">
+
+        <img class="imgFooter" src="../../images/Group (1).png" alt="">
+
+    </div>
+    <script type="module" src="./js/main.js"></script>
+</body>
+
+</html>

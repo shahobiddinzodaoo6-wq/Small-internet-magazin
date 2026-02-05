@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+
+<body
+    style="background-color: rgb(232, 232, 232); font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+
+    <div style="display: flex; justify-content: center; ">
+
+        <div style="width: 300px; height: 230vh;background-color: white; border-right: 1px solid #23232133;">
+            <img style="margin: 30px 80px;" src="../../images/Group (5).png" alt="">
+            <div style="margin-top: 20px; margin-left: 30px;">
+                <a style="text-decoration: none; color: black;" href="../Home/index.html">
+                    <h1 style="font-size: 17px; padding: 10px;">Dashboard</h1>
+
+                </a>
+                <div style="width: 220px; height: 46px; border-radius: 7px; background-color: #4A69E2; color: white;">
+                    <h1 style="margin: 20px; font-size: 17px;  padding: 10px;">All products</h1>
+                </div>
+                <h1 style="margin: 20px; font-size: 17px;">Order list</h1>
+            </div>
+            <select style="border: none; outline: none; font-size: 20px; margin: 20px 40px;" class="Filterscategory">
+                <option value="Categories">Categories</option>
+            </select>
+        </div>
+
+        <div style="width: 80%;">
+            <div style="background-color: white;  height: 90px;  ">
+                <div style="display: flex; gap: 20px; padding-top: 20px; padding-left: 950px; ">
+                    <img style="width: 28px; height: 28px; margin-top: 10px;" src="../../images/Search (1).png" alt="">
+                    <img style="width: 28px; height: 28px; margin-top:10px ;" src="../../images/notifications.png"
+                        alt="">
+                    <select style="width: 110px; height: 45px; border-radius: 8px; " name="" id="">
+                        <option value="Admin">ADMIN</option>
+                    </select>
+                </div>
+            </div>
+            <div style="width: 95%; height: 900px; border-radius: 10px; background-color: white; margin: 30px;">
+                <form>
+                    <div style="display: flex; gap: 30px;">
+                        <div style="margin: 30px;">
+                            <input
+                                style="width: 400px; height: 43px; border-radius: 5px; outline: none; border: none; border: 1px solid gray; padding-left: 20px; "
+                                placeholder="Product Name..." type="text" name="name" id=""> <br>
+                            <input
+                                style="width: 400px; height: 80px; border-radius: 5px; outline: none; margin-top: 20px;  border: none; border: 1px solid gray; padding-left: 20px;"
+                                placeholder="Description..." type="text" name="description" id=""> <br>
+
+                            <input
+                                style="width: 400px; height: 43px; border-radius: 5px; outline: none; border: none; border: 1px solid gray; padding-left: 20px; margin-top: 40px;"
+                                placeholder="Category" type="text" name="categories" id=""> <br>
+                            <div style="display: flex; gap: 10px;">
+                                <input
+                                    style="width: 195px; height: 43px; border-radius: 5px; outline: none; border: none; border: 1px solid gray; padding-left: 20px; margin-top: 40px;"
+                                    placeholder="price" type="text" name="price" id=""> <br>
+                                <input
+                                    style="width: 195px; height: 43px; border-radius: 5px; outline: none; border: none; border: 1px solid gray; padding-left: 20px; margin-top: 40px;"
+                                    placeholder="category" type="text" name="category" id=""> <br>
+                            </div>
+                        </div>
+                        <div style="margin: 30px;">
+                            <img class="prevent" src="" style="width: 400px; height: 400px; border-radius: 20px; " alt="">
+                            <input style="mask-type: 20px;" type="file" multiple name="image" id="">
+                            <button style="width: 100px; height: 40px; border-radius: 10px; background-color: dodgerblue; color: white; border: none; outline: none; margin-top: 20px;" type="submit">Save</button>
+                            <button style="width: 100px; height: 40px; border-radius: 10px; background-color: dodgerblue; color: white; border: none; outline: none;" type="button">Cansel</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+
+        </div>
+
+    </div>
+    <script type="module" src="./js/main.js"></script>
+</body>
+
+</html>

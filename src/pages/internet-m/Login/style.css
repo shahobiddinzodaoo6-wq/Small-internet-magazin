@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+.imgMn {
+    display: none;
+}
+
+
+.inputLogin{
+    width: 400px;
+    height: 43px;
+    border: none;
+    border-radius: 5px;
+    border: 1px solid #232321;
+    background-color: transparent;
+    padding-left: 20px;
+    margin-top: 20px;
+}
+
+.inputLogin2{
+    width: 400px;
+    height: 43px;
+    border: none;
+    border-radius: 5px;
+    border: 1px solid #232321;
+    background-color: transparent;
+    padding-left: 20px;
+    margin-top: 20px;
+}
+
+
+
+
+.johnOur {
+    width: 1400px;
+    height: 400px;
+    background-color: #4A69E2;
+    margin: auto;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+}
+
+
+
+.johnOur2 {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 50px;
+}
+
+.aboutUs {
+    width: 1400px;
+    height: 600px;
+    border-radius: 50px;
+    margin: auto;
+    background-color: #232321;
+    position: relative;
+    bottom: 70px;
+}
+
+.aboutUsDiv {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding-top: 40px;
+}
+
+.imgFooter {
+    width: 1270px;
+    height: 290px;
+    margin: 85px 60px;
+}
+
+
+.imgFooter {
+    width: 1270px;
+    height: 290px;
+    margin: 85px 60px;
+}
+
+
+.imgFooter2{
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+@media(max-width: 500px) {
+    .menu {
+        display: none;
+    }
+
+    .allMenu {
+        position: relative;
+        right: 38px;
+    }
+
+    .imgMn {
+        display: block;
+        width: 33px;
+        height: 33px;
+        margin: 15px;
+    }
+
+    .doit {
+        font-size: 75px;
+        margin-left: 20px;
+    }
+
+    .bigImg {
+        margin-left: 20px;
+        width: 455px;
+        height: 470px;
+        background-image: url(../../images/image\ 14\ \(1\).png);
+    }
+
+    .bigImgTex {
+        font-size: 27px;
+    }
+
+    .bigImg2 {
+        padding-top: 150px;
+    }
+
+    .bigImgTex2 {
+        font-size: 15px;
+    }
+
+    .smallImg {
+        width: 100px;
+        height: 100px;
+    }
+
+    .bigImg3 {
+        width: 230px;
+    }
+
+    .smallImg2 {
+        width: 100px;
+        height: 100px;
+        margin-top: 5px;
+    }
+
+    .divImgSmall {
+        margin-top: 70px;
+    }
+
+    .newDrop {
+        font-size: 25px;
+    }
+
+    .newDropDiv {
+        gap: 20px;
+    }
+
+    .box {
+        grid-template-columns: 250px 250px;
+        grid-template-rows: 300px;
+        margin-left: 20px;
+        gap: 0px;
+    }
+
+    .grid2 {
+        width: 200px;
+        height: 170px;
+    }
+
+    .grid2Img {
+        width: 180px;
+        height: 150px;
+    }
+
+    .grid2Tex {
+        font-size: 20px;
+    }
+
+    .grid2Btn {
+        width: 200px;
+    }
+
+    .CategoriesDiv {
+        gap: 80px;
+    }
+
+    .CategoriesTex {
+        font-size: 30px;
+    }
+
+    .Categories {
+        height: 100px;
+    }
+
+    .CategoriesDiv {
+        padding-top: 0px;
+    }
+
+    .CategoriesBox {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .CategoriesBox2 {
+        width: 100%;
+    }
+
+    .CategoriesBoxImg {
+        margin: 50px 30px;
+    }
+
+    .CategoriesBoxImg1 {
+        margin: 50px 30px;
+    }
+
+    .CategoriesBox1 {
+        width: 100%;
+
+    }
+
+    .johnOur {
+        width: 95%;
+        height: 550px;
+    }
+
+    .johnOur2 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .aboutUs {
+        width: 95%;
+        height: 1020px;
+
+    }
+
+    .aboutUsDiv {
+        flex-direction: column;
+        align-items: center;
+    }
+    .imgFooter{
+        display: none;
+    }
+    .imgFooter2{
+        display: block;
+    margin: 85px 60px;
+
+    }
+}

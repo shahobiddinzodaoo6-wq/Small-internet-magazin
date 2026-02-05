@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.chart-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 600px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.filters button {
+  border: 1px solid #ddd;
+  background: transparent;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.filters .active {
+  background: #111;
+  color: #fff;
+}
+
+
+
+
+table{
+    border-radius: 20px;
+    width: 94%;
+    margin: auto;
+    text-align: center;
+    border-collapse: collapse;
+    background-color: white;
+
+}
+
+tr{
+    border-top: 1px solid  lightgray;
+}
+
+th,td{
+    padding: 20px;
+}
+
+.Delivered{
+    color: #4A69E2;
+}
+
+.Canceled{
+    color: #FFA52F;
+}

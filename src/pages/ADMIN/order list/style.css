@@ -1,0 +1,44 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+table{
+    border-radius: 20px;
+    width: 94%;
+    margin: auto;
+    text-align: center;
+    border-collapse: collapse;
+    background-color: white;
+
+}
+
+tr{
+    border-top: 1px solid  lightgray;
+}
+
+th,td{
+    padding: 20px;
+}
+
+.Delivered{
+    color: #4A69E2;
+}
+
+.Canceled{
+    color: #FFA52F;
+}
+
+
+.btns{
+    width: 60px;
+    height: 35px;
+    border-radius: 10px;
+    background-color: transparent;
+    border: 1px solid;
+    margin-left: 10px;
+    margin-top: 20px;
+}

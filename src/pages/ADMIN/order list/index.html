@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+
+<body
+    style="background-color: rgb(232, 232, 232); font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+
+    <div style="display: flex; justify-content: center; ">
+
+        <div style="width: 300px; height: 230vh;background-color: white; border-right: 1px solid #23232133;">
+            <img style="margin: 30px 80px;" src="../../images/Group (5).png" alt="">
+            <div style="margin-top: 20px; margin-left: 30px;">
+                <a style="text-decoration: none; color: black;" href="../All products/index.html">
+
+                    <h1 style="font-size: 17px; padding: 10px;">Dashboard</h1>
+                </a>
+                <a style="text-decoration: none; color: black;" href="../All products/index.html"> <h1 style="margin: 20px; font-size: 17px;">All products</h1></a>
+                <div style="width: 220px; height: 46px; border-radius: 7px; background-color: #4A69E2; color: white;">
+                    <h1 style="margin: 20px; font-size: 17px; padding: 10px;">Order list</h1>
+                </div>
+            </div>
+            <select style="border: none; outline: none; font-size: 20px; margin: 20px 40px;" class="Filterscategory">
+                <option value="Categories">Categories</option>
+            </select>
+        </div>
+
+        <div style="width: 80%;">
+            <div style="background-color: white;  height: 90px;  ">
+                <div style="display: flex; gap: 20px; padding-top: 20px; padding-left: 950px; ">
+                    <img style="width: 28px; height: 28px; margin-top: 10px;" src="../../images/Search (1).png" alt="">
+                    <img style="width: 28px; height: 28px; margin-top:10px ;" src="../../images/notifications.png"
+                        alt="">
+                    <select style="width: 110px; height: 45px; border-radius: 8px; " name="" id="">
+                        <option value="Admin">ADMIN</option>
+                    </select>
+                </div>
+            </div>
+
+            <h1 style="margin-top: 20px; margin-left: 30px;">Orders List</h1>
+            <p style="margin-top: 5px; margin-left: 30px; margin-bottom: 40px;">Home > Order List</p>
+          
+
+            <table>
+                <thead>
+                    <tr  style="border: none;">
+                        <th>
+                            <input type="checkbox" style="width: 26px; height: 26px; " name="" id="">
+                        </th>
+                        <th>Product</th>
+                        <th>Order ID</th>
+                        <th>Date</th>
+                        <th>Customer Name</th>
+                        <th>Status</th>
+                        <th>Amount</th>
+                    </tr>
+                </thead>
+                <tbody class="tbody">
+                      
+                </tbody>
+            </table>
+            <div style="margin-left: 100px;" class="pagination"></div>
+
+        </div>
+
+    </div>
+    <script type="module" src="./js/main.js"></script>
+</body>
+
+</html>

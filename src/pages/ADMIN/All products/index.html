@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+</head>
+
+<body
+    style="background-color: rgb(232, 232, 232); font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+    <dialog style="width: 500px; height: 200px; margin: auto; border: none; outline: none;" class="deletModal">
+        <h1 style="font-size: 20px; font-weight: 100; margin: 20px;">Are you really wanna delete this product</h1>
+        <button class="yes"
+            style="width: 100px; height: 40px; border-radius: 10px; margin-left: 20px; border: none; outline: none; background-color: rgb(7, 142, 7); color: white; ">Yes</button>
+        <button
+            style="width: 100px; height: 40px; border-radius: 10px; background-color: rgb(172, 53, 53); color: white; border: none;">No</button>
+    </dialog>
+    <div style="display: flex; justify-content: center; ">
+
+        <div style="width: 300px; height: 230vh;background-color: white; border-right: 1px solid #23232133;">
+            <img style="margin: 30px 80px;" src="../../images/Group (5).png" alt="">
+            <div style="margin-top: 20px; margin-left: 30px;">
+                <a style="text-decoration: none; color: black;" href="../Home/index.html">
+                    <h1 style="font-size: 17px; padding: 10px;">Dashboard</h1>
+
+                </a>
+                <div style="width: 220px; height: 46px; border-radius: 7px; background-color: #4A69E2; color: white;">
+                    <h1 style="margin: 20px; font-size: 17px;  padding: 10px;">All products</h1>
+                </div>
+                <a style="text-decoration: none; color: black;"  href="../order list/index.html"> 
+                    <h1 style="margin: 20px; font-size: 17px;">Order list</h1>
+
+                </a>
+            </div>
+            <select style="border: none; outline: none; font-size: 20px; margin: 20px 40px;" class="Filterscategory">
+                <option value="Categories">Categories</option>
+            </select>
+        </div>
+
+        <div style="width: 80%;">
+            <div style="background-color: white;  height: 90px;  ">
+                <div style="display: flex; gap: 20px; padding-top: 20px; padding-left: 950px; ">
+                    <img style="width: 28px; height: 28px; margin-top: 10px;" src="../../images/Search (1).png" alt="">
+                    <img style="width: 28px; height: 28px; margin-top:10px ;" src="../../images/notifications.png"
+                        alt="">
+                    <select style="width: 110px; height: 45px; border-radius: 8px; " name="" id="">
+                        <option value="Admin">ADMIN</option>
+                    </select>
+                </div>
+            </div>
+            <div style="display: flex; justify-content: space-between; margin: 30px;">
+                <div>
+                    <h1 style="font-size: 30px;">All Products</h1>
+                    <p>Home > All Products</p>
+                </div>
+                <button
+                     class="plus"  style="width: 170px; height: 43px; border-radius: 7px; border: none; background-color:#232321; color: white;">+
+                    ADD NEW PRODUCT</button>
+            </div>
+            <div class="box">
+
+            </div>
+            <div style="margin-left: 100px;" class="pagination"></div>
+        </div>
+
+    </div>
+
+    <script type="module" src="./js/main.js"></script>
+</body>
+
+</html>
